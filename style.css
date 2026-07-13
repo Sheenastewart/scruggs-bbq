@@ -1,0 +1,435 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #f1f1f1;
+  line-height: 1.4;
+  background: url('building.jpg') center/cover no-repeat fixed;
+  text-shadow: 0 0 2px #000;
+  font-weight: 500;
+}
+
+/* Headings */
+h1 {
+  color: #ffffff;
+  font-size: 80px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-shadow: 
+    -2px -2px 4px rgba(0, 0, 0, 0.9),
+     2px -2px 4px rgba(0, 0, 0, 0.9),
+    -2px  2px 4px rgba(0, 0, 0, 0.9),
+     2px  2px 4px rgba(0, 0, 0, 0.9);
+}
+
+h2 {
+  color: #ffffff;
+  font-size: 60px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-shadow: 
+    -2px -2px 4px rgba(0, 0, 0, 0.9),
+     2px -2px 4px rgba(0, 0, 0, 0.9),
+    -2px  2px 4px rgba(0, 0, 0, 0.9),
+     2px  2px 4px rgba(0, 0, 0, 0.9);
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 1rem;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+               -1px  1px 0 #000, 1px  1px 0 #000;
+  letter-spacing: 0.3px;
+}
+
+h3 {
+  color: crimson;
+  font-weight: 800;
+  font-size: 2.5rem;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+               -1px  1px 0 #000, 1px  1px 0 #000;
+  letter-spacing: 0.3px;
+  margin-bottom: 0.5rem;
+}
+
+/* Header */
+header {
+  background-color: rgba(0, 0, 0, 0.85);
+  color: #f3eeee;
+  padding: 0.3rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 1rem;
+  overflow-x: auto; /* Let content scroll if too wide */
+}
+
+header h1 {
+  font-size: 3rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+  color: crimson;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  flex-shrink: 1;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+nav li {
+  flex-shrink: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.25rem;
+  text-shadow: 
+    -1px -1px 0 #000,  
+     1px -1px 0 #000,
+    -1px  1px 0 #000,
+     1px  1px 0 #000;
+  white-space: nowrap;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: black;
+  font-size: 30px;
+  text-shadow: 
+    -1px -1px 0 white,  
+     1px -1px 0 white,
+    -1px  1px 0 white,
+     1px  1px 0 white;
+}
+
+
+/* Hero Section */
+.hero {
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #f8eeee;
+  position: relative;
+}
+
+
+.hero h2 {
+  font-size: clamp(4.5rem, 10vw, 6rem);
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  line-height: 1.2;
+}
+
+
+/* About Section */
+.about {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.about h2 {
+  margin-bottom: 1rem;
+  font-size: 50px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 30px;
+  color: #fff;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+               -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+/* Menu Layout */
+.menu {
+  padding: 3rem 2rem;
+  font-size: 30px;
+  color: crimson;
+}
+
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.menu-items.small-grid {
+  max-width: 800px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.menu-items.small-grid .menu-item {
+  max-width: 350px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.menu-item {
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+}
+
+.menu-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.menu-item p {
+  font-size: 0.95rem;
+  color: white;
+}
+
+/* Meats Section */
+.meat-list {
+  max-width: 700px;
+  margin: 2rem auto;
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 10px rgba(124, 28, 28, 0.2);
+}
+
+.meat-item {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid crimson;
+  padding: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.meat-name {
+  color: crimson;
+  font-weight: bold;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+               -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.meat-price {
+  color: white;
+  font-weight: normal;
+}
+
+/* Combo Section */
+.combo-note {
+  text-align: center;
+  font-size: 1.1rem;
+  font-style: italic;
+  color: white;
+  margin-bottom: 1.5rem;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+               -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.combo-list {
+  max-width: 750px;
+  margin: 0 auto 3rem auto;
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.2);
+}
+
+.combo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid crimson;
+  font-size: 30px;
+  font-weight: 600;
+  color: crimson;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+               -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.combo-item:last-child {
+  border-bottom: none;
+}
+
+/* Sides */
+.side-list {
+  max-width: 700px;
+  margin: 2rem auto;
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 15px rgba(220, 20, 60, 0.3);
+}
+
+.side-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid crimson;
+  padding: 0.75rem 0;
+  font-size: 1.2rem;
+  transition: background-color 0.2s ease;
+}
+
+.side-item:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.side-name {
+  color: crimson;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+               -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.side-prices {
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+               -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+/* Drinks & Desserts */
+.drink-list, .dessert-list {
+  max-width: 700px;
+  margin: 2rem auto;
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 15px rgba(220, 20, 60, 0.3);
+  color: #fff;
+}
+
+.drink-items li, .dessert-items li {
+  list-style: none;
+  font-size: 40px;
+  font-weight: 600;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid crimson;
+  color: crimson;
+  letter-spacing: 0.5px;
+  text-align: center;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+               -1px  1px 0 #000, 1px  1px 0 #000;
+}
+
+.drink-price p, .dessert-price p {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+               -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+.menu-items.centered {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.menu-items.centered .menu-item {
+  flex: 1 1 280px;
+  max-width: 350px;
+  box-sizing: border-box;
+}
+
+/* Default Grid Layout */
+.potato-grid,
+.plate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  justify-items: center; /* Center single/last row items horizontally */
+}
+
+/* Fix wide screen centering for last row (when only 1–2 items) */
+@media (min-width: 768px) {
+  .potato-grid .menu-item:nth-last-child(-n+2):nth-child(odd),
+  .plate-grid .menu-item:nth-last-child(-n+2):nth-child(odd) {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+
+/* Contact Section */
+.contact {
+  padding: 3rem 2rem;
+  background-color: rgb(0, 0, 0);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  margin-bottom: 1rem;
+}
+
+.contact p {
+  margin-bottom: 0.5rem;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .side-item {
+    font-size: 40px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .side-prices {
+    margin-top: 0.25rem;
+  }
+}
